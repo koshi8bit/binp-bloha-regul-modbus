@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ModbusSlaveDirectChannels>
+  <DirectSlaveCh Name="Область данных 1" Descr="" Length="8" Offset="0" Type="DiscreteInputs" VarName="PLC_PRG.boo" />
+  <DirectSlaveCh Name="Область данных 2" Descr="" Length="8" Offset="8" Type="DiscreteInputs" VarName="PLC_PRG.btn" />
+  <DirectSlaveCh Name="Область данных 3" Descr="" Length="8" Offset="16" Type="DiscreteInputs" VarName="PLC_PRG.bbb" />
+  <DirectSlaveCh Name="Область данных 8" Descr="" Length="8" Offset="24" Type="DiscreteInputs" VarName="PLC_PRG.to_pc_b" />
+  <DirectSlaveCh Name="Область данных 9" Descr="" Length="8" Offset="0" Type="Coils" VarName="PLC_PRG.bool_buf" />
+  <DirectSlaveCh Name="Область данных 4" Descr="" Length="2" Offset="0" Type="InputRegisters" VarName="PLC_PRG.rea" />
+  <DirectSlaveCh Name="Область данных 5" Descr="" Length="2" Offset="2" Type="InputRegisters" VarName="PLC_PRG.to_pc_r" />
+  <DirectSlaveCh Name="Область данных 6" Descr="" Length="1" Offset="1000" Type="InputRegisters" VarName="PLC_PRG.i" />
+  <DirectSlaveCh Name="Область данных 7" Descr="" Length="1" Offset="1000" Type="HoldingRegisters" VarName="PLC_PRG.from_pc_i" />
+</ModbusSlaveDirectChannels>

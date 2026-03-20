@@ -1,0 +1,6 @@
+*.opt
+*.precompilecache
+*.bootinfo
+*.bootinfo_guids
+*.compileinfo
+*.~u
