@@ -1,4 +1,6 @@
-﻿# Modbus REGUL
+﻿# REGUL
+
+## Modbus
 
 Тип | Modbus | Регул
 --- | --- | ---
@@ -17,3 +19,9 @@ AO | Holding Registers | Регистры хранения
 ---
 
 ![](img/003.png)
+
+## ADC/DAC
+
+y = k1 * x + k0
+
+файл DPA-311-v2.39
